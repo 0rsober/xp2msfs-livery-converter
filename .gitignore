@@ -1,0 +1,29 @@
+# Python
+___pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+# Virtual environments
+venv/
+.venv/
+env/
+# VS Code
+.vscode/
+# System files
+.DS_Store
+Thumbs.db
+# Local test data
+samples/
+input/
+output/
+exports/
+#Aircraft/livery source files - DO NOT UPLOAD TO GITHUB
+*.blend
+*.dds
+*.png
+*.jpg
+*.tga
+*.jpeg
+*.bmp
+*.psd
+*.psb
